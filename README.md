@@ -9,7 +9,7 @@ No dependencies. It reads `.itermcolors` plists, Windows Terminal JSON, Alacritt
 ## Install
 
 ```sh
-python3 -m pip install git+https://github.com/botyoiu852/lumio-terminal-contrast
+python3 -m pip install git+https://github.com/lumiocraft/lumio-terminal-contrast
 ```
 
 Or from a checkout:
@@ -117,7 +117,7 @@ The real output lists every reading; this is shortened.
 ```yaml
 - name: Keep the scheme readable
   run: |
-    pip install git+https://github.com/botyoiu852/lumio-terminal-contrast
+    pip install git+https://github.com/lumiocraft/lumio-terminal-contrast
     terminal-contrast dotfiles/alacritty.toml --check
 ```
 
