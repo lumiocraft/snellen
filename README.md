@@ -6,6 +6,10 @@ A colour scheme can look great in a screenshot and still make `git diff` unreada
 
 No dependencies. It reads `.itermcolors` plists, Windows Terminal JSON, Alacritty TOML and generic JSON palettes.
 
+![terminal-contrast checking two real colour schemes](docs/terminal.png)
+
+The screenshot is a real run over the Alacritty and Windows Terminal schemes in `examples/`: 2 colours below 3.0:1, 3 between 3.0:1 and 4.5:1.
+
 ## Install
 
 ```sh
@@ -32,19 +36,38 @@ terminal-contrast scheme.json --json
 Real output for the two example schemes:
 
 ```
-$ terminal-contrast examples/alacritty.toml
+$ terminal-contrast examples/alacritty.toml examples/windows-terminal.json
 alacritty.toml  background #1d1f21
-  x black            #1d1f21    1.00:1
+  ! black            #1d1f21    1.00:1
   x red              #3a1d1d    1.08:1
   x bright black     #666666    2.88:1
   ! bright red       #cc6666    4.46:1
     blue             #81a2be    6.18:1
     magenta          #b294bb    6.18:1
-    ...
+    bright magenta   #c9a9d1    7.94:1
+    cyan             #8abeb7    7.97:1
+    bright blue      #9bb8d3    8.02:1
+    green            #b5bd68    8.22:1
     foreground       #c5c8c6    9.80:1
+    white            #c5c8c6    9.80:1
+    bright cyan      #a1d3cc   10.00:1
+    yellow           #f0c674   10.26:1
+    bright green     #d7e08a   11.75:1
+    bright yellow    #f6d78b   11.82:1
     bright white     #eaeaea   13.74:1
 
-1 scheme checked: 3 below 3.0:1 (fail), 1 between 3.0:1 and 4.5:1 (warn)
+Lumio Night  background #0b0e14
+  ! black            #0b0e14    1.00:1
+    red              #ff6b6b    6.96:1
+    blue             #6aa9ff    8.03:1
+    green            #8bd450   10.70:1
+    cyan             #5ad4d4   10.86:1
+    yellow           #ffd166   13.40:1
+    foreground       #e6e6e6   15.48:1
+    white            #e6e6e6   15.48:1
+    cursor           #e6e6e6   15.48:1
+
+2 schemes checked: 2 below 3.0:1 (fail), 3 between 3.0:1 and 4.5:1 (warn)
 ```
 
 `x` is below 3:1, which fails even for large text. `!` is between 3:1 and 4.5:1: readable for a heading, not for code.
