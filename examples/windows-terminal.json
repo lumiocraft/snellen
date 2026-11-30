@@ -1,0 +1,22 @@
+{
+  "name": "Lumio Night",
+  "background": "#0b0e14",
+  "foreground": "#e6e6e6",
+  "cursorColor": "#e6e6e6",
+  "black": "#0b0e14",
+  "red": "#ff6b6b",
+  "green": "#8bd450",
+  "yellow": "#ffd166",
+  "blue": "#6aa9ff",
+  "purple": "#c792ea",
+  "cyan": "#5ad4d4",
+  "white": "#e6e6e6",
+  "brightBlack": "#4b5263",
+  "brightRed": "#ff8f8f",
+  "brightGreen": "#a5e37a",
+  "brightYellow": "#ffe08a",
+  "brightBlue": "#8fc2ff",
+  "brightPurple": "#dbb2f5",
+  "brightCyan": "#8ae6e6",
+  "brightWhite": "#ffffff"
+}

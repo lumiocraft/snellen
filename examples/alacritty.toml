@@ -1,0 +1,24 @@
+# A dark scheme with one deliberate mistake: the red is nearly invisible.
+[colors.primary]
+background = "#1d1f21"
+foreground = "#c5c8c6"
+
+[colors.normal]
+black = "#1d1f21"
+red = "#3a1d1d"
+green = "#b5bd68"
+yellow = "#f0c674"
+blue = "#81a2be"
+magenta = "#b294bb"
+cyan = "#8abeb7"
+white = "#c5c8c6"
+
+[colors.bright]
+black = "#666666"
+red = "#cc6666"
+green = "#d7e08a"
+yellow = "#f6d78b"
+blue = "#9bb8d3"
+magenta = "#c9a9d1"
+cyan = "#a1d3cc"
+white = "#eaeaea"
