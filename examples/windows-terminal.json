@@ -1,9 +1,9 @@
 {
-  "name": "Lumio Night",
-  "background": "#0b0e14",
+  "name": "Warm Night",
+  "background": "#1c1613",
   "foreground": "#e6e6e6",
   "cursorColor": "#e6e6e6",
-  "black": "#0b0e14",
+  "black": "#1c1613",
   "red": "#ff6b6b",
   "green": "#8bd450",
   "yellow": "#ffd166",

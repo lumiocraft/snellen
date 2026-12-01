@@ -13,7 +13,7 @@ The screenshot is a real run over the Alacritty and Windows Terminal schemes in 
 ## Install
 
 ```sh
-python3 -m pip install git+https://github.com/lumiocraft/lumio-snellen
+python3 -m pip install git+https://github.com/lumiocraft/snellen
 ```
 
 Or from a checkout:
@@ -56,16 +56,16 @@ alacritty.toml  background #1d1f21
     bright yellow    #f6d78b   11.82:1
     bright white     #eaeaea   13.74:1
 
-Lumio Night  background #0b0e14
-  ! black            #0b0e14    1.00:1
-    red              #ff6b6b    6.96:1
-    blue             #6aa9ff    8.03:1
-    green            #8bd450   10.70:1
-    cyan             #5ad4d4   10.86:1
-    yellow           #ffd166   13.40:1
-    foreground       #e6e6e6   15.48:1
-    white            #e6e6e6   15.48:1
-    cursor           #e6e6e6   15.48:1
+Warm Night  background #1c1613
+  ! black            #1c1613    1.00:1
+    red              #ff6b6b    6.45:1
+    blue             #6aa9ff    7.44:1
+    green            #8bd450    9.91:1
+    cyan             #5ad4d4   10.06:1
+    yellow           #ffd166   12.41:1
+    foreground       #e6e6e6   14.34:1
+    white            #e6e6e6   14.34:1
+    cursor           #e6e6e6   14.34:1
 
 2 schemes checked: 2 below 3.0:1 (fail), 3 between 3.0:1 and 4.5:1 (warn)
 ```
@@ -112,16 +112,16 @@ Run over the 1127 schemes in [mbadolato/iTerm2-Color-Schemes](https://github.com
   "version": "0.1.0",
   "schemes": [
     {
-      "scheme": "Lumio Night",
-      "background": "#0b0e14",
+      "scheme": "Warm Night",
+      "background": "#1c1613",
       "readings": [
-        { "name": "black", "hex": "#0b0e14", "ratio": 1.0, "level": "warning" },
-        { "name": "red", "hex": "#ff6b6b", "ratio": 6.96, "level": "ok" }
+        { "name": "black", "hex": "#1c1613", "ratio": 1.0, "level": "warning" },
+        { "name": "red", "hex": "#ff6b6b", "ratio": 6.45, "level": "ok" }
       ],
-      "issues": ["black and bright black are hard to tell apart (#0b0e14 / #4b5263)"]
+      "issues": []
     }
   ],
-  "summary": { "schemes": 1, "failures": 0, "warnings": 1 }
+  "summary": {"schemes": 1, "failures": 0, "warnings": 1}
 }
 ```
 
@@ -140,7 +140,7 @@ The real output lists every reading; this is shortened.
 ```yaml
 - name: Keep the scheme readable
   run: |
-    pip install git+https://github.com/lumiocraft/lumio-snellen
+    pip install git+https://github.com/lumiocraft/snellen
     snellen dotfiles/alacritty.toml --check
 ```
 
