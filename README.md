@@ -1,25 +1,25 @@
-# terminal-contrast
+# snellen
 
 Check a terminal colour scheme for readable contrast.
 
-A colour scheme can look great in a screenshot and still make `git diff` unreadable: dark red on a dark background, grey comments at 2:1, green and cyan you cannot tell apart. `terminal-contrast` reads the scheme you already use (iTerm2, Windows Terminal, Alacritty or plain JSON), computes the WCAG contrast ratio of every colour against the background, and tells you which ones will cost you.
+A colour scheme can look great in a screenshot and still make `git diff` unreadable: dark red on a dark background, grey comments at 2:1, green and cyan you cannot tell apart. `snellen` reads the scheme you already use (iTerm2, Windows Terminal, Alacritty or plain JSON), computes the WCAG contrast ratio of every colour against the background, and tells you which ones will cost you.
 
 No dependencies. It reads `.itermcolors` plists, Windows Terminal JSON, Alacritty TOML and generic JSON palettes.
 
-![terminal-contrast checking two real colour schemes](docs/terminal.png)
+![snellen checking two real colour schemes](docs/terminal.png)
 
 The screenshot is a real run over the Alacritty and Windows Terminal schemes in `examples/`: 2 colours below 3.0:1, 3 between 3.0:1 and 4.5:1.
 
 ## Install
 
 ```sh
-python3 -m pip install git+https://github.com/lumiocraft/lumio-terminal-contrast
+python3 -m pip install git+https://github.com/lumiocraft/lumio-snellen
 ```
 
 Or from a checkout:
 
 ```sh
-PYTHONPATH=src python3 -m termcontrast my-scheme.itermcolors
+PYTHONPATH=src python3 -m snellen my-scheme.itermcolors
 ```
 
 Python 3.8 or newer.
@@ -27,16 +27,16 @@ Python 3.8 or newer.
 ## Use
 
 ```sh
-terminal-contrast ~/dotfiles/alacritty.toml
-terminal-contrast schemes/*.itermcolors --quiet
-terminal-contrast scheme.json --check     # exit 1 when a colour falls below 3:1
-terminal-contrast scheme.json --json
+snellen ~/dotfiles/alacritty.toml
+snellen schemes/*.itermcolors --quiet
+snellen scheme.json --check     # exit 1 when a colour falls below 3:1
+snellen scheme.json --json
 ```
 
 Real output for the two example schemes:
 
 ```
-$ terminal-contrast examples/alacritty.toml examples/windows-terminal.json
+$ snellen examples/alacritty.toml examples/windows-terminal.json
 alacritty.toml  background #1d1f21
   ! black            #1d1f21    1.00:1
   x red              #3a1d1d    1.08:1
@@ -140,8 +140,8 @@ The real output lists every reading; this is shortened.
 ```yaml
 - name: Keep the scheme readable
   run: |
-    pip install git+https://github.com/lumiocraft/lumio-terminal-contrast
-    terminal-contrast dotfiles/alacritty.toml --check
+    pip install git+https://github.com/lumiocraft/lumio-snellen
+    snellen dotfiles/alacritty.toml --check
 ```
 
 ## Limits

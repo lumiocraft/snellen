@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 
-from termcontrast import cli
+from snellen import cli
 
 
 GOOD = "[colors.primary]\nbackground = \"#0b0e14\"\nforeground = \"#e6e6e6\"\n[colors.normal]\nred = \"#ff6b6b\"\n"
@@ -54,7 +54,7 @@ class CliTests(unittest.TestCase):
     def test_unreadable_file_exits_two(self):
         code, _, err = self.run_cli([os.path.join(self.root, "missing.toml")])
         self.assertEqual(code, 2)
-        self.assertIn("terminal-contrast:", err)
+        self.assertIn("snellen:", err)
 
     def test_min_ratio_option(self):
         code, out, _ = self.run_cli([self.good, "--min-ratio", "20"])

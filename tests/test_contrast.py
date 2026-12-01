@@ -1,6 +1,6 @@
 import unittest
 
-from termcontrast import contrast
+from snellen import contrast
 
 
 class ContrastTests(unittest.TestCase):

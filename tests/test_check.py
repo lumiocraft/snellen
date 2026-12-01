@@ -1,7 +1,7 @@
 import unittest
 
-from termcontrast import check
-from termcontrast.parse import Scheme
+from snellen import check
+from snellen.parse import Scheme
 
 
 def scheme(background, foreground, colours):

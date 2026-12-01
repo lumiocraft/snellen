@@ -5,7 +5,7 @@ import shutil
 import tempfile
 import unittest
 
-from termcontrast import parse
+from snellen import parse
 
 
 ITERM = {

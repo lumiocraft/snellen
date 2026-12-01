@@ -19,7 +19,7 @@ EPILOG = """exit codes:
 
 def build_parser():
     parser = argparse.ArgumentParser(
-        prog="terminal-contrast",
+        prog="snellen",
         description=DESCRIPTION,
         epilog=EPILOG,
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -29,7 +29,7 @@ def build_parser():
     parser.add_argument("--check", action="store_true", help="exit 1 when a colour falls below 3:1")
     parser.add_argument("--json", action="store_true", help="print the result as JSON")
     parser.add_argument("--quiet", action="store_true", help="only print schemes with problems")
-    parser.add_argument("--version", action="version", version="terminal-contrast " + __version__)
+    parser.add_argument("--version", action="version", version="snellen " + __version__)
     return parser
 
 
@@ -41,7 +41,7 @@ def main(argv=None):
         try:
             scheme = load_scheme(path)
         except ColourError as error:
-            sys.stderr.write("terminal-contrast: %s\n" % error)
+            sys.stderr.write("snellen: %s\n" % error)
             unreadable += 1
             continue
         results.append(evaluate(scheme, min_ratio=args.min_ratio))
