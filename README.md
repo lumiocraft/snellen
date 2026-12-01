@@ -37,29 +37,29 @@ Real output for the two example schemes:
 
 ```
 $ snellen examples/alacritty.toml examples/windows-terminal.json
-alacritty.toml  background #1d1f21
-  ! black            #1d1f21    1.00:1
-  x red              #3a1d1d    1.08:1
-  x bright black     #666666    2.88:1
-  ! bright red       #cc6666    4.46:1
-    blue             #81a2be    6.18:1
-    magenta          #b294bb    6.18:1
-    bright magenta   #c9a9d1    7.94:1
-    cyan             #8abeb7    7.97:1
-    bright blue      #9bb8d3    8.02:1
-    green            #b5bd68    8.22:1
-    foreground       #c5c8c6    9.80:1
-    white            #c5c8c6    9.80:1
-    bright cyan      #a1d3cc   10.00:1
-    yellow           #f0c674   10.26:1
-    bright green     #d7e08a   11.75:1
-    bright yellow    #f6d78b   11.82:1
-    bright white     #eaeaea   13.74:1
+alacritty.toml  background #1e1a17
+  ! black            #1e1a17    1.00:1
+  x red              #3a1d1d    1.13:1
+  ! bright black     #666666    3.01:1
+    bright red       #cc6666    4.66:1
+    blue             #7f95a3    5.54:1
+    magenta          #b5928f    6.15:1
+    bright magenta   #cca9a4    8.05:1
+    cyan             #8abeb7    8.34:1
+    bright blue      #a3b8c2    8.39:1
+    green            #b5bd68    8.59:1
+    foreground       #c5c8c6   10.25:1
+    white            #c5c8c6   10.25:1
+    bright cyan      #a1d3cc   10.45:1
+    yellow           #f0c674   10.73:1
+    bright green     #d7e08a   12.28:1
+    bright yellow    #f6d78b   12.35:1
+    bright white     #eaeaea   14.36:1
 
 Warm Night  background #1c1613
   ! black            #1c1613    1.00:1
+    blue             #7f95a3    5.73:1
     red              #ff6b6b    6.45:1
-    blue             #6aa9ff    7.44:1
     green            #8bd450    9.91:1
     cyan             #5ad4d4   10.06:1
     yellow           #ffd166   12.41:1
@@ -67,7 +67,7 @@ Warm Night  background #1c1613
     white            #e6e6e6   14.34:1
     cursor           #e6e6e6   14.34:1
 
-2 schemes checked: 2 below 3.0:1 (fail), 3 between 3.0:1 and 4.5:1 (warn)
+2 schemes checked: 1 below 3.0:1 (fail), 3 between 3.0:1 and 4.5:1 (warn)
 ```
 
 `x` is below 3:1, which fails even for large text. `!` is between 3:1 and 4.5:1: readable for a heading, not for code.
@@ -116,7 +116,7 @@ Run over the 1127 schemes in [mbadolato/iTerm2-Color-Schemes](https://github.com
       "background": "#1c1613",
       "readings": [
         { "name": "black", "hex": "#1c1613", "ratio": 1.0, "level": "warning" },
-        { "name": "red", "hex": "#ff6b6b", "ratio": 6.45, "level": "ok" }
+        { "name": "blue", "hex": "#7f95a3", "ratio": 5.73, "level": "ok" }
       ],
       "issues": []
     }
