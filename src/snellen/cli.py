@@ -44,6 +44,10 @@ def main(argv=None):
             sys.stderr.write("snellen: %s\n" % error)
             unreadable += 1
             continue
+        if not scheme.colours:
+            sys.stderr.write("snellen: %s: no ANSI colours found (JSON needs a Windows Terminal layout or a 'colors' list or map)\n" % path)
+            unreadable += 1
+            continue
         results.append(evaluate(scheme, min_ratio=args.min_ratio))
 
     if not results:

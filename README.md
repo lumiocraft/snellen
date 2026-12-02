@@ -6,9 +6,19 @@ A colour scheme can look great in a screenshot and still make `git diff` unreada
 
 No dependencies. It reads `.itermcolors` plists, Windows Terminal JSON, Alacritty TOML and generic JSON palettes.
 
-![snellen checking two real colour schemes](docs/terminal.png)
+**1. The input**: a scheme with one deliberate mistake, a nearly invisible red
 
-The screenshot is a real run over the Alacritty and Windows Terminal schemes in `examples/`: 2 colours below 3.0:1, 3 between 3.0:1 and 4.5:1.
+![alacritty.toml with a dark red on a dark background](docs/step1-scheme.png)
+
+**2. Check it**
+
+![snellen listing every colour with its contrast ratio](docs/step2-run.png)
+
+**3. Fail the build**
+
+![exit code 1 with --check](docs/step3-check.png)
+
+
 
 ## Install
 
@@ -22,7 +32,7 @@ Or from a checkout:
 PYTHONPATH=src python3 -m snellen my-scheme.itermcolors
 ```
 
-Python 3.8 or newer.
+Python 3.10 or newer (the versions CI tests).
 
 ## Use
 
