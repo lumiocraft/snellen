@@ -9,7 +9,7 @@ description = "Check a terminal colour scheme for readable contrast (WCAG)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Lumio" }]
+authors = [{ name = "Lumiocraft" }]
 keywords = ["terminal", "color-scheme", "contrast", "wcag", "accessibility", "cli"]
 classifiers = [
     "Environment :: Console",
