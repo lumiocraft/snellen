@@ -20,6 +20,22 @@ No dependencies. It reads `.itermcolors` plists, Windows Terminal JSON, Alacritt
 
 
 
+## Start here
+
+1. Install it:
+
+   ```sh
+   python3 -m pip install git+https://github.com/lumiocraft/snellen
+   ```
+
+2. Check a scheme:
+
+   ```sh
+   snellen ~/dotfiles/alacritty.toml
+   ```
+
+3. It reports the contrast of every colour pair in the scheme. `--check` exits 1 when one falls below 3:1, which is what makes it usable in CI.
+
 ## Install
 
 ```sh
